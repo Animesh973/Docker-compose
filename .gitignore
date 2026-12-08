@@ -1,0 +1,6 @@
+.env
+.git/
+target/
+*.jar
+*.class
+__pycache__/
